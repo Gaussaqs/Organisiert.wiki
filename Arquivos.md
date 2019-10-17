@@ -1,1 +1,0 @@
-![](https://www.draw.io/?state=%7B"folderId":"0ALsgtixyGMMlUk9PVA","action":"create","userId":"102147141309743415937"%7D#G1Y0iPPpx6k6W7osMo_vLvu4D2QulUm9Y7)
